@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Turnos de Banco</title>
+</head>
+
+<body>
+    <table border="1" cellspacing="1" cellpadding="4">
+        <thead>
+            <tr>
+                <th colspan="6">Sistema de Turnos - Banco Finanzas Seguras</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td colspan="6"><b>Asignacion de turnos</b></td>
+            </tr>
+            <tr>
+                <td>Cliente:</td>
+                <td>
+                    <input type="text" name="cliente" id="txt-id-cliente" size="30" placeholder="Nombres y apellidos">
+                </td>
+                <td>Turno asignado:</td>
+                <td>
+                    <input type="text" id="txt-id-turno-asignado" size="10" readonly>
+                </td>
+                <td colspan="2">
+                    <button id="btn-id-asignar-turno">Asignar turno</button>
+                </td>
+            </tr>
+            <tr>
+                <td>Mensaje:</td>
+                <td colspan="5">
+                    <input type="text" id="txt-id-mensaje" size="75" readonly>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="6"><b>Atencion en ventanilla</b></td>
+            </tr>
+            <tr>
+                <td>Turno en atencion:</td>
+                <td>
+                    <input type="text" id="txt-id-turno-atencion" size="10" readonly>
+                </td>
+                <td>Cliente en atencion:</td>
+                <td>
+                    <input type="text" id="txt-id-cliente-atencion" size="30" readonly>
+                </td>
+                <td colspan="2">
+                    <button id="btn-id-atender-siguiente">Atender siguiente</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="6"><b>Estadisticas del dia</b></td>
+            </tr>
+            <tr>
+                <td>Turnos totales:</td>
+                <td><input type="text" id="txt-id-turnos-totales" size="6" readonly></td>
+                <td>Atendidos:</td>
+                <td><input type="text" id="txt-id-turnos-atendidos" size="6" readonly></td>
+                <td>Pendientes:</td>
+                <td><input type="text" id="txt-id-turnos-pendientes" size="6" readonly></td>
+            </tr>
+            <tr>
+                <td>Porcentaje atendido:</td>
+                <td><input type="text" id="txt-id-porcentaje-atencion" size="6" readonly></td>
+                <td colspan="2">
+                    <button id="btn-id-ver-estadisticas">Ver estadisticas del dia</button>
+                </td>
+                <td colspan="2">
+                    <input type="text" id="txt-id-mensaje-jornada" size="40" readonly>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="6"><b>Lista de turnos</b></td>
+            </tr>
+            <tr>
+                <td colspan="6">
+                    <table border="1" cellspacing="1" cellpadding="3" width="100%" id="tb-id-turnos">
+                        <thead>
+                            <tr>
+                                <th>Turno</th>
+                                <th>Cliente</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tb-id-turnos-detalle">
+                            <tr>
+                                <td colspan="3" align="center">Sin turnos registrados</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <script type="module" src="./src/app.js"></script>
+</body>
+</html>
